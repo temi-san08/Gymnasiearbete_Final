@@ -1,0 +1,754 @@
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    background-color: #50514F;
+    color: #FFFCFF;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    min-height: 120px;
+    padding: 25px 45px;
+    background-color: 50514F;
+    border-bottom: 1px solid #CBD4C2;
+
+    display: flex;
+    align-items: center;
+}
+
+/* LOGO */
+
+.logo img {
+    height: 45px;
+    width: auto;
+    display: block;
+    border: 1px solid #CBD4C2;
+}
+
+/* HEADER TITLE */
+
+.header-title {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-title h1 {
+    margin: 0;
+    color: #FFFFFA;
+    font-size: 3.2rem;
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+
+
+/* MOBILE HEADER */
+
+@media (max-width: 550px) {
+
+    .navbar {
+        min-height: 85px;
+        padding: 15px;
+    }
+
+    .logo img {
+        height: 32px;
+    }
+
+    .header-title h1 {
+        font-size: 1.4rem;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+/* PAGE LAYOUT */
+
+.page-layout {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+    align-items: flex-start;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: 1px solid #CBD4C2;
+    padding: 25px;
+    border-radius: 4px;
+
+    position: sticky;
+    top: 25px;
+    align-self: flex-start;
+
+    /* Sidebar scrolling */
+    max-height: calc(100vh - 50px);
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    color: #50514F;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.filter-section {
+    margin-bottom: 25px;
+}
+
+.filter-section h3 {
+    color: #FFFCFF;
+    font-size: 14px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+/* SEARCH AND PRICE INPUTS */
+
+.filter-section input[type="text"],
+.filter-section input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #CBD4C2;
+    border-radius: 4px;
+    background-color: #FFFFFA;
+    color: #50514F;
+}
+
+/* BRAND CHECKBOXES */
+
+.filter-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #FFFCFF;
+    cursor: pointer;
+}
+
+.filter-section input[type="checkbox"] {
+    accent-color: #FFFCFF;
+    margin-right: 7px;
+}
+
+/* RESET BUTTON */
+
+#reset-filters {
+    width: 100%;
+    padding: 12px;
+    background-color: #50514F;
+    color: #FFFCFF;
+    border: 4px solid #CBD4C2;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#reset-filters:hover {
+    background-color: #CBD4C2;
+    color: #50514F;
+    border:4px solid  #50514F ;
+}
+
+
+
+
+
+
+
+/* CAR RESULT COUNTER */
+
+#car-count {
+    color: #CBD4C2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0 0 20px;
+}
+
+/* CARS CONTAINER */
+
+.cars-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* INDIVIDUAL CAR CARD */
+
+.car-card {
+    width: 280px;
+    background-color: #CBD4C2;
+    color: #FFFFFA;
+    border: 1px solid #1C2321;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    border-color: #EEF1EF;
+}
+
+/* CAR IMAGE */
+
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+/* CAR INFORMATION */
+
+.car-info {
+    padding: 18px;
+}
+
+.car-info h2 {
+    color: #1C2321;
+    font-size: 17px;
+    margin: 0 0 8px;
+    text-transform: uppercase;
+}
+
+.car-info h3 {
+    color: #7D98A1;
+    font-size: 22px;
+    margin: 0 0 15px;
+}
+
+.car-info p {
+    color: #1C2321;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* PRICE */
+
+.car-info .price {
+    color:  #7D98A1;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* RENT BUTTON */
+
+.car-info button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #1C2321 ;
+    border-color:#CBD4C2 ;
+    color: #CBD4C2 ;
+    border: 0.5px solid #251605 #FFFFFA;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.car-info button:hover {
+
+    background-color: #CBD4C2 ;
+    border-color:#1C2321 ;
+    color: #1C2321;
+}
+
+.image-credit {
+    display: block;
+    font-size: 10px;
+    color: #1C2321;
+    text-align: right;
+    margin-top: 4px;
+    font-weight: normal;
+}
+
+
+
+/* TABLETS AND SMALL SCREENS */
+
+@media (max-width: 800px) {
+
+    .page-layout {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .car-card {
+        width: calc(50% - 13px);
+    }
+}
+
+
+
+/* HAMBURGER BUTTON */
+.filter-toggle {
+    display: none;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .page-layout {
+        flex-direction: column;
+        padding-top: 65px;
+    }
+
+    /* FIXED HAMBURGER BUTTON */
+
+    .filter-toggle {
+        display: block;
+        left: 0;
+        width: 100%;
+        padding: 10px;
+        background-color: #50514F;
+        color: #FFFCFF;
+        border: none;
+        border-bottom: 1px solid #CBD4C2;
+        font-size: 1rem;
+        cursor: pointer;
+        text-align: left;
+        z-index: 2000;
+    }
+
+    /* FILTER SIDEBAR */
+
+    .sidebar {
+        display: none;
+        position: static;
+        width: 100%;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .sidebar.show {
+        display: block;
+    }
+
+    .cars-container {
+        width: 100%;
+    }
+
+    .car-card {
+        width: 100%;
+    }
+
+   
+
+    .car-card img {
+         height: 300px;
+        
+    }
+    
+    
+}
+
+
+
+
+
+
+/* WHY US SECTION */
+.why-us {
+    padding: 70px 8%;
+    background-color: #BB8588;
+    border-top: 1px solid #E5E8E1;
+    color: #1C2321;
+}
+
+.why-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.why-header h2 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 0 0 20px;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    color: #1C2321;
+}
+
+.section-description {
+    color: #1C2321;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ABOUT VELOCAR SECTION */
+
+.experience-section {
+    padding: 70px 15%;
+    background-color: #CBD4C2;
+    color: #251605;
+    border-top: 1px solid #251605;
+}
+
+.experience-content {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-tag {
+    color: #5D4638;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.experience-content h2 {
+    color: #251605;
+    font-family: "Playfair Display", serif;
+    font-size: 2.2rem;
+    line-height: 1.3;
+    margin: 18px 0 25px;
+}
+
+.experience-content p {
+    color: #251605;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* ABOUT MOBILE */
+
+@media (max-width: 800px) {
+
+    .experience-section {
+        padding: 50px 8%;
+    }
+
+    .experience-content h2 {
+        font-size: 1.8rem;
+    }
+}
+
+
+/* TERMS & CONDITIONS SECTION */
+
+.terms-section {
+    padding: 65px 10%;
+    background-color: #EEF1EF;
+    color: #1C2321;
+    border-top: 1px solid #50514F;
+}
+
+.terms-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.terms-container h2 {
+    color: #251605;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.terms-updated {
+    color: #80624E;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+
+
+/* EXPANDED TERMS */
+
+.terms-item {
+    margin-top: 35px;
+}
+
+.terms-item h3 {
+    color: #80624E;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.terms-item p {
+    color: #1C2321;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+
+
+
+
+
+/* BOOKING POPUP */
+
+.booking-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(37, 22, 5, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.booking-box {
+    background-color: #E5E8E1;
+    color: #1C2321;
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 35px;
+    border: 1px solid #E5E8E1;
+    border-radius: 5px;
+    position: relative;
+}
+
+.close-booking {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #E5E8E1;
+    cursor: pointer;
+}
+
+.booking-box h2 {
+    font-size: 23px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.booking-box h3 {
+    color: #1C2321;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin: 25px 0 15px;
+}
+
+.booking-box p {
+    color: #EEF1EF;
+    font-size: 13px;
+}
+
+.booking-box label {
+    display: block;
+    font-size: 13px;
+    margin: 15px 0 7px;
+}
+
+.booking-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #1C2321;
+    background-color: white;
+    font-size: 14px;
+}
+
+#booking-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #251605;
+    color:#CBD4C2;
+    border: 2px solid #CBD4C2;
+
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+#booking-form button:hover {
+
+    background-color: #CBD4C2;
+    color: #251605;
+    border: 2px solid #251605;
+}
+
+.booking-popup[hidden] {
+    display: none;
+}
+
+
+
+
+/* FOOTER SECTION */
+
+.footer {
+    background-color:#50514F ;
+    color: #FFFFFA;
+    padding: 55px 7%;
+    border-top: 2px solid #1C2321;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* FOOTER COLUMNS */
+
+.footer-col {
+    flex: 1;
+    min-width: 0;
+}
+
+.footer-col h3 {
+    color: #CBD4C2;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+.footer-col p {
+    color: #FFFFFA;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* LOGO */
+
+.footer-logo {
+    width: 140px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.footer-description {
+    max-width: 250px;
+}
+
+/* SOCIAL MEDIA */
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.footer-socials img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+
+.footer-socials img:hover {
+    transform: translateY(-4px);
+}
+
+/* FOOTER LINKS */
+
+.footer-col a {
+    color: #FFFFFA;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-col a:hover {
+    color: #F1AB86;
+}
+
+/* BRANDS IN TWO COLUMNS */
+
+.brands-list {
+    display: flex;
+    gap: 35px;
+}
+
+.brands-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.brands-list li {
+    margin-bottom: 12px;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+
+    .footer-col {
+        flex: 1 1 40%;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .footer-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-col {
+        width: 100%;
+    }
+
+    .brands-list {
+        gap: 50px;
+    }
+}

@@ -1,0 +1,276 @@
+/* LENIS SMOOTH SCROLL*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.lenis {
+  height: auto;
+}
+
+.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis-smooth [data-lenis-prevent] {
+  scroll-overflow: contain;
+}
+
+body {
+  margin: 0;
+  background: #090909;
+  color: #cfcfcf;
+  font-family: "Montserrat", serif;
+  line-height: 1.9;
+  letter-spacing: 0.3px;
+}
+
+/*NAVBAR*/
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 30px;
+  position: relative;
+}
+
+/* Logo */
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+/* Middle nav links container */
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 25px 15px 25px;
+  border-radius: 30px;
+  border-bottom: 2px solid #e09d00;
+}
+
+/* Nav links */
+.nav-links a {
+  text-decoration: none;
+  color: #e09d00;
+  font-size: 14px;
+  transition: 0.3s ease;
+  font-family: PlayfairDisplay;
+}
+
+.nav-links a:hover {
+  border-bottom: 1px solid #e09d00;
+
+}
+
+/* Book now button */
+.nav-btn a {
+  padding: 10px 18px;
+  background: #e09d00;
+  color: #111;
+  border-radius: 25px;
+  text-decoration: none;
+  border: 1px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  font-family: PlayfairDisplay;
+}
+
+.nav-btn a:hover {
+  background: black;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+}
+
+/* NAVBAR RESPONSIVE */
+
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .nav-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-btn a {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/*MAIN CONTAINER*/
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 80px 120px 80px;
+}
+
+/*  HEADING */
+
+.container h1 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: PlayfairDisplay;
+}
+
+.updated {
+  color: #777;
+  font-size: 11px;
+  margin-bottom: 70px;
+  letter-spacing: 1px;
+}
+
+/* SECTIONS (TERMS CONTENT)*/
+
+section {
+  margin-bottom: 60px;
+}
+
+section h2 {
+  color: #e09d00;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  font-family: PlayfairDisplay;
+}
+
+section p {
+  font-size: 13px;
+  color: #bdbdbd;
+  text-align: justify;
+}
+
+/*FOOTER */
+
+.footer {
+  background-color: #111;
+  color: white;
+  padding: 60px 0 40px 0;
+  font-family: "Montserrat", serif;
+  border-top: 2px solid #e09d00; /* The gold rim strip */
+}
+
+.footer-container {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.footer-col {
+  flex: 1;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.footer-description {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 14px;
+  padding-right: 20px;
+}
+
+.footer-col h3 {
+  color: #e09d00;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  font-family: PlayfairDisplay;
+}
+
+.footer-col p {
+  font-size: 15px;
+  color: #eee;
+  margin: 10px 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /*Create 2 equal-width columns.*/
+  gap: 8px 20px;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #e09d00;
+  padding-left: 5px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.footer-socials img {
+  width: 28px;
+  height: 28px;
+  transition: 0.3s ease;
+  opacity: 0.8;
+}
+
+.footer-socials img:hover {
+  transform: translateY(-4px) scale(1.1);
+  opacity: 1;
+}
+
+/* FOOTER RESPONSIV */
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-description {
+    padding-right: 0;
+  }
+}

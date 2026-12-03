@@ -1,0 +1,389 @@
+/* LENIS SMOOTH SCROLL*/
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis-smooth [data-lenis-prevent] {
+  scroll-overflow: contain;
+}
+
+/*BODY STYLES*/
+
+body {
+  background: #000000;
+  font-family: "Montserrat", serif;
+  margin: 0;
+  padding: 20px;
+  color: #ffffff;
+}
+
+h1 {
+  color: #e09d00;
+}
+
+/*NAVBAR*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 30px;
+  color: black;
+  position: relative;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 25px 15px 25px;
+  border-radius: 30px;
+  border-bottom: 2px solid #e09d00;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e09d00;
+  font-size: 13px;
+  transition: 0.3s ease;
+  font-family: PlayfairDisplay;
+}
+
+.nav-links a:hover {
+  border-bottom: 1px solid #e09d00;
+  transform: translateY(5px);
+}
+
+.nav-btn a {
+  padding: 10px 18px;
+  background: #e09d00;
+  color: #111;
+  border: 1px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  font-family: PlayfairDisplay;
+}
+
+.nav-btn a:hover {
+  background: black;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+}
+
+/*PAGE HEADING*/
+
+.heading {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.heading h1 {
+  color: #e09d00;
+  font-size: clamp(2rem, 5vw, 42px);
+  letter-spacing: 4px;
+  margin: 0;
+  text-align: center;
+  font-family: PlayfairDisplay;
+}
+
+/*BRAND FILTER BUTTONS*/
+
+.brand-filter-buttons {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.brand-filter-buttons button {
+  background: black;
+  color: #e09d00;
+  border: 1px solid rgba(224, 157, 0, 0.5);
+  padding: 6px 10px;
+  margin: 4px;
+  border-radius: 14px;
+  font-size: 11px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.brand-filter-buttons button:hover {
+  background: #e09d00;
+  color: black;
+  border: 1px solid #e09d00;
+}
+
+/*PRICE FILTER BUTTONS*/
+
+.price-filter-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.price-filter-buttons button {
+  background: black;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+  padding: 8px 13px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+}
+
+.price-filter-buttons button:hover {
+  background: #e09d00;
+  color: black;
+}
+
+/*  CARS FLEET CONTAINER */
+
+.cars-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.cars-container > div {
+  display: contents; /*  disregards car cards division rather gives a more free flow of car images */
+}
+
+/* CAR CARD */
+.car-card {
+  background: #292929;
+  padding: 15px;
+  border-radius: 20px;
+  flex: 1 1 320px; /* Cars can exoand, shrink and preferred width. */
+  border: 1px solid rgba(255, 255, 255, 0.05); /*  thin border to seperate the background and cards.  */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  overflow: hidden; /* Prevents images from spilling outside rounded corners. */
+}
+
+/* CAR IMAGE */
+.cars-container img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 10px;
+  background-color: #111;
+}
+
+.car-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6);
+  border-top: 3px solid rgba(224, 157, 0, 0.4);
+}
+
+.car-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.car-card li::before {
+  content: "•";
+  color: #ffffff;
+  margin-right: 8px;
+}
+
+.car-card p {
+  font-size: 14px;
+}
+
+.car-card h3 {
+  font-size: 20px;
+  font-family: PlayfairDisplay;
+}
+
+.credit {
+  font-size: 11px;
+  color: #888;
+  margin-top: 6px;
+}
+
+/* DESCRIPTION BOX */
+.description-border {
+  border: 2px solid #e09d00;
+  border-radius: 12px;
+  padding: 10px;
+  margin-top: 10px;
+  background: rgba(224, 157, 0, 0.05);
+}
+
+/* PRICE ROW */
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  gap: 10px;
+}
+
+/* RENT BUTTON */
+.rent-btn {
+  padding: 8px 14px;
+  background: #e09d00;
+  color: black;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 13px;
+  font-family: "Playfair Display", serif;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  white-space: nowrap; /* Prevents button text from wrapping.*/
+}
+
+.rent-btn:hover {
+  background: transparent;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+  transform: translateY(-2px);
+}
+
+/*FOOTER */
+
+.footer {
+  background-color: #111;
+  color: white;
+  padding: 60px 0 40px 0;
+  font-family: "Montserrat", serif;
+  border-top: 2px solid #e09d00; /* The gold rim strip */
+}
+
+.footer-container {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.footer-col {
+  flex: 1;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.footer-description {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 14px;
+  padding-right: 20px;
+}
+
+.footer-col h3 {
+  color: #e09d00;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  font-family: PlayfairDisplay;
+}
+
+.footer-col p {
+  font-size: 15px;
+  color: #eee;
+  margin: 10px 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /*Create 2 equal-width columns.*/
+  gap: 8px 20px;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #e09d00;
+  padding-left: 5px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.footer-socials img {
+  width: 28px;
+  height: 28px;
+  transition: 0.3s ease;
+  opacity: 0.8;
+}
+
+.footer-socials img:hover {
+  transform: translateY(-4px) scale(1.1);
+  opacity: 1;
+}
+/*   RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .price-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rent-btn {
+    width: fit-content;
+    text-align: center;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-description {
+    padding-right: 0;
+  }
+
+  .footer-col ul {
+    grid-template-columns: 1fr;
+  }
+}

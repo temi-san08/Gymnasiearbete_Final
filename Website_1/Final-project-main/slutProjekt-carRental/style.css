@@ -1,0 +1,492 @@
+html {
+  scroll-behavior: smooth;
+}
+
+html.lenis {
+  height: auto;
+}
+
+.lenis-smooth {
+  scroll-behavior: auto !important; /* Disables the browser smooth scrolling because Lenis handles it. */
+}
+
+.lenis-smooth [data-lenis-prevent] {
+  scroll-overflow: contain;
+}
+
+body {
+  margin: 0;
+  padding: 0; /*Removes browser default spacing*/
+  box-sizing: border-box;
+  font-family: "Antic Didone", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+/*BACKGROUND */
+
+/* VIDEO BACKGROUND */
+
+#bg-video {
+  position: fixed; /*video stays fixed behing page */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%; /*Video covers the entire screen */
+  object-fit: cover; /*prevents vidoe from stretching */
+  z-index: -2; /*places the video behing everything else  */
+  object-position: center;
+}
+
+/*DARK OVERLAY */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+/*  NAVIGATION BAR */
+
+/*  NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 30px;
+  color: black;
+  position: relative;
+}
+
+/*  NAVBAR MIDDLE LINKS CONTAINER */
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 25px 15px 25px;
+  border-radius: 30px;
+  border-bottom: 2px solid #e09d00;
+}
+
+/*  NAVBAR MIDDLE LINKS */
+.nav-links a {
+  text-decoration: none;
+  color: #e09d00;
+  font-size: 13px;
+  transition: 0.3s ease;
+  font-family: PlayfairDisplay;
+}
+
+/*  NAVBAR MIDDLE LINKS HOVER */
+.nav-links a:hover {
+  border-bottom: 1px solid #e09d00;
+  transform: translateY(5px); /*Moves link downward */
+}
+
+/* NAVBAR BUTTON "BOOK NOW"*/
+.nav-btn a {
+  padding: 10px 18px;
+  background: #e09d00;
+  color: #111;
+  border-radius: 25px;
+  text-decoration: none;
+  border: 1px;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: PlayfairDisplay;
+  transition: all 0.5s ease; /*smooth animation effect*/
+}
+
+/* NAVBAR BUTTON "BOOK NOW" HOVER */
+.nav-btn a:hover {
+  background: black;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+}
+
+/*LOGO IMAGE*/
+.logo img {
+  height: 35px;
+  width: auto;
+  display: block;
+}
+
+/* RESPONSIVE NAVBAR */
+
+@media (max-width: 768px) {
+  /*smaller screens*/
+  .navbar {
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .nav-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .nav-links {
+    flex-direction: column; /*stack items vertically*/
+    align-items: center;
+  }
+
+  .nav-btn a {
+    width: 50%;
+    text-align: center;
+  }
+}
+
+/* HERO SECTION */
+.hero {
+  height: 55vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  color: white;
+
+  margin-top: -10px;
+}
+
+.hero h1 {
+  font-family: PlayfairDisplay;
+  font-size: 3.2rem;
+  letter-spacing: 4px;
+  margin-bottom: 5px;
+}
+
+/* HERO SECTION h1 RESPONSIVE  */
+@media (max-width: 500px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+
+.hero h2 {
+  font-size: 1.1rem;
+  color: #e09d00;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.hero p {
+  font-size: 1rem;
+  color: #ddd;
+  margin-bottom: 0;
+}
+
+/* "RENT NOW" BUTTON */
+.btn {
+  display: block;
+  width: fit-content;
+  margin: 10px auto;
+  padding: 10px 20px;
+  background: black;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: 150ms ease;
+  letter-spacing: 1px;
+  font-size: 14px;
+  box-shadow: 0 4px 15px rgba(224, 157, 0, 0.3);
+}
+
+/* "RENT NOW" BUTTON HOVER */
+.btn:hover {
+  background: #e09d00;
+  color: black;
+}
+
+/* CAR BRAND STRIP */
+
+.brand-strip {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px); /* glass/blurred IL effect */
+  border-top: 1px solid rgba(224, 157, 0, 0.2);
+  border-bottom: 1px solid rgba(224, 157, 0, 0.2);
+  padding: 25px 0;
+  margin-top: 55px;
+  text-align: center;
+}
+
+.brand-title {
+  color: #e09d00;
+  font-size: 12px;
+  font-family: PlayfairDisplay;
+  letter-spacing: 3px;
+  margin-bottom: 13px;
+}
+
+.brand-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.brand-list a {
+  color: #b68a1e;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 3px;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.brand-list a:hover {
+  color: #e09d00;
+  transform: translateY(-2px);
+}
+
+/* EXPERIENCE/ABOUT SECTIOO */
+
+.experience-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  padding: 100px 60px;
+  color: white;
+  background: rgba(0, 0, 0, 0.75);
+  border-top: 2.5px solid #e09d00;
+}
+
+/* LEFT SIDE (VIDEO) */
+.experience-media {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.experience-media video {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* RIGHT SIDE (TEXT) */
+.experience-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* TAG */
+.section-tag {
+  color: #e09d00;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-family: PlayfairDisplay;
+}
+
+/* TITLE */
+.experience-content h2 {
+  font-size: 1.9rem;
+  margin: 10px 0 18px 0;
+  line-height: 1.2;
+  font-family: PlayfairDisplay;
+}
+
+/* PARAGRAPHS */
+.experience-content p {
+  color: #d1d1d1;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+/* EXPERINCE/ABOUT US RESPONSIVE */
+@media (max-width: 900px) {
+  .experience-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .experience-media video {
+    max-width: 100%;
+  }
+
+  .experience-content {
+    align-items: center;
+  }
+}
+
+/* WHY US SECTION*/
+
+.why-us {
+  min-height: 100vh;
+  padding: 100px 8%;
+  background: rgba(0, 0, 0, 0.75);
+  border-top: 2.5px solid #e09d00;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.why-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 70px;
+}
+
+.why-header h2 {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  font-family: PlayfairDisplay;
+}
+
+.section-description {
+  color: #b5b5b5;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .why-header h2 {
+    font-size: 2.6rem;
+  }
+
+  .why-us {
+    min-height: auto;
+    padding: 80px 8%;
+  }
+}
+
+/*FOOTER */
+
+.footer {
+  background-color: #111;
+  color: white;
+  padding: 60px 0 40px 0;
+  font-family: "Montserrat", serif;
+  border-top: 2px solid #e09d00; /* The gold rim strip */
+}
+
+.footer-container {
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+.footer-col {
+  flex: 1;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  height: 50px;
+  margin-bottom: 20px;
+}
+
+.footer-description {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 14px;
+  padding-right: 20px;
+}
+
+.footer-col h3 {
+  color: #e09d00;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  font-family: PlayfairDisplay;
+}
+
+.footer-col p {
+  font-size: 15px;
+  color: #eee;
+  margin: 10px 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /*Create 2 equal-width columns.*/
+  gap: 8px 20px;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #e09d00;
+  padding-left: 5px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.footer-socials img {
+  width: 28px;
+  height: 28px;
+  transition: 0.3s ease;
+  opacity: 0.8;
+}
+
+.footer-socials img:hover {
+  transform: translateY(-4px) scale(1.1);
+  opacity: 1;
+}
+
+/* FOTTER SECTION RESPONSIVE*/
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-description {
+    padding-right: 0;
+  }
+}

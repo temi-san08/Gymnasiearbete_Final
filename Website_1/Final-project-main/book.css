@@ -1,0 +1,205 @@
+/* LENIS SMOOTH SCROLL INTEGRATION*/
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis-smooth [data-lenis-prevent] {
+  scroll-overflow: contain;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", serif;
+  background-image: url(visuals/samuele-errico-piccarini-FMbWFDiVRPs-unsplash.jpg);
+  background-size: cover; /* background image */
+  position: relative;
+}
+
+/* dark overlay so text is readable */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: -1; /* positions it at the back*/
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 30px;
+  color: black;
+  position: relative;
+}
+
+/* NAVBAR MIDDLE LINKS CONTAINER */
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap; /*  If there isn’t enough space on one line, move onto the next line*/
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 25px 15px 25px;
+  border-radius: 30px;
+  border-bottom: 2px solid #e09d00;
+}
+
+/* NAVBAR MIDDLE LINKS */
+.nav-links a {
+  text-decoration: none;
+  color: #e09d00;
+  font-size: 12px;
+  transition: 0.3s ease;
+  font-family: PlayfairDisplay;
+}
+
+.nav-links a:hover {
+  border-bottom: 1px solid #e09d00;
+  
+}
+
+/*"BOOK NOW" button/link top right corner*/
+.nav-btn a {
+  padding: 8px 16px;
+  background: #e09d00;
+  color: #111;
+  border: 1px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  font-family: PlayfairDisplay;
+}
+
+.nav-btn a:hover {
+  background: black;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+}
+
+/*logo image top left corner*/
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+/*
+RESPONSIVE NAVBAR*/
+
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .nav-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-btn a {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* PAGE CONTAINER */
+
+.booking-card h1 {
+  color: #e09d00;
+  margin-bottom: 5px;
+  font-size: 25px;
+  font-family: PlayfairDisplay;
+}
+
+.booking-card {
+  width: auto;
+  height: auto;
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.65);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.booking-card p {
+  margin-bottom: 25px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px;
+  border: 1px;
+  border-radius: 8px;
+  background: #e09d00;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: black;
+  color: #e09d00;
+  border: 1px solid #e09d00;
+}
+
+.credit {
+  font-size: 11px;
+  color: #888;
+}
+
+.credit a {
+  color: #e09d00;
+  font-size: 11px;
+}

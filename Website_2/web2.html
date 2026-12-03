@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="web2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>VeloCar Rental 2</title>
+</head>
+
+<body>
+
+<!-- HOMEPAGE -->
+<section class="hero">
+
+    <img src="Mörkgrön lyxbil i futuristisk miljö.png" alt="Luxury car">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo-2.png" alt="VeloCar Logo">
+            <h2>VELOCAR RENTAL</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#fleet">Our Fleet</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO TEXT -->
+    <div class="hero-content">
+        <h1>Rent in Style</h1>
+        <h2>That Suits You</h2>
+        <button onclick="location.href='#booking'">RESERVE YOUR CAR</button>
+    </div>
+
+    
+    <!-- BOOKING PANEL -->
+    <div class="booking-box" id="booking">
+
+        <div class="booking-fields">
+
+            <!-- SELECT CAR -->
+            <div class="booking-field">
+                <label for="booking-car">SELECT YOUR CAR</label>
+                <select id="booking-car">
+                    <option value="">Choose a car...</option>
+                </select>
+            </div>
+
+            <!-- PICK-UP DATE -->
+            <div class="booking-field">
+                <label for="pickup-date">PICK-UP DATE</label>
+                <input type="date" id="pickup-date">
+            </div>
+
+            <!-- RETURN DATE -->
+            <div class="booking-field">
+                <label for="return-date">RETURN DATE</label>
+                <input type="date" id="return-date">
+            </div>
+
+        </div>
+
+        <button id="continue-booking">CONTINUE →</button>
+
+    </div>
+
+
+</section>¨
+
+
+
+
+<!-- PERSONAL INFORMATION POPUP -->
+<div class="booking-popup" id="booking-popup">
+
+    <div class="booking-popup-content">
+
+        <button class="close-popup" id="close-popup">&times;</button>
+
+        <h2>COMPLETE YOUR BOOKING</h2>
+        <p>Please enter your contact information.</p>
+
+        <form id="booking-form">
+
+            <div class="booking-input">
+                <label for="customer-name">FULL NAME</label>
+                <input type="text" id="customer-name"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div class="booking-input">
+                <label for="customer-email">EMAIL ADDRESS</label>
+                <input type="email" id="customer-email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="booking-input">
+                <label for="customer-phone">PHONE NUMBER</label>
+                <input type="tel" id="customer-phone"
+                       placeholder="Enter your phone number" required>
+            </div>
+
+            <button type="submit">SUBMIT BOOKING</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- OUR FLEET -->
+<section class="fleet" id="fleet">
+
+    <h2>OUR COLLECTION</h2>
+
+        <!-- FLEET FILTERS -->
+    <div class="fleet-filters">
+
+        <input type="text" id="search-input" placeholder="Search cars...">
+
+        <select id="brand-filter">
+            <option value="">All Brands</option>
+        </select>
+
+        <select id="price-filter">
+            <option value="">All Prices</option>
+            <option value="0-1000">Under £1,000</option>
+            <option value="1000-2000">£1,000 - £2,000</option>
+            <option value="2000-3000">£2,000 - £3,000</option>
+            <option value="3000-999999">£3,000+</option>
+        </select>
+
+        <button id="reset-filters">RESET</button>
+
+    </div>
+
+    <div class="fleet-container" id="fleet-container">
+        <!-- JavaScript will generate the car cards here -->
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE SECTION -->
+<section class="experience">
+
+    <div class="experience-content">
+
+        <h2>EXPERIENCE LUXURY WITHOUT COMPROMISE</h2>
+
+        <p>
+            At VeloCar, we redefine premium car rentals by combining elite vehicles, world-class service, and unforgettable driving experiences across Sweden.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ABOUT US -->
+<section class="about" id="about">
+
+    <div class="about-text">
+
+        <p>ABOUT VELOCAR</p>
+
+        <h2>Luxury Car Rental Crafted For Every Journey</h2>
+
+        <p>
+            At VeloCar, we believe luxury is more than transportation — it is an experience defined by comfort, performance, and attention to detail. Our carefully selected fleet includes some of the world’s most iconic vehicles, offering a perfect balance between elegance and power.
+        </p>
+
+        <p>
+            Whether you're driving through the city, arriving at an important event, or planning a memorable road trip across Sweden, VeloCar provides vehicles designed to elevate every moment behind the wheel. From refined luxury sedans to high-performance supercars, every rental is prepared with the highest standards of quality and presentation.
+        </p>
+
+        <p>
+            We are dedicated to delivering a seamless premium experience from booking to return. With flexible rental options, professional customer support, and a passion for automotive excellence, VeloCar gives you the freedom to travel in unmatched style and confidence.
+        </p>
+
+    </div>
+
+    <div class="about-image">
+        <img src="Grön sportbil i dramatiskt ljus.png"
+             alt="Close-up of a dark green luxury sports car">
+    </div>
+
+</section>
+
+
+
+
+<!-- FOOTER SECTION -->
+<footer class="footer" id="contact">
+
+    <div class="footer-container">
+
+        <!-- COLUMN 1: LOGO & MOTTO -->
+        <div class="footer-col">
+
+            <img src="logo-2.png" alt="VeloCar Logo" class="footer-logo">
+
+            <p class="footer-description">
+                Experience performance, elegance, and comfort like never before.
+                Drive the car you've always imagined.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="#">
+                    <img src="icons-img/icons8-facebook-48.png" alt="Facebook">
+                </a>
+
+                <a href="#">
+                    <img src="icons-img/icons8-instagram-50.png" alt="Instagram">
+                </a>
+
+                <a href="#">
+                    <img src="icons-img/icons8-x-50.png" alt="X">
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- COLUMN 2: CONTACT INFORMATION -->
+        <div class="footer-col">
+
+            <h3>CONTACTS</h3>
+
+            <p><strong>076 798 ****</strong></p>
+            <p>velocars@gmail.com</p>
+            <p>Björkgatan 14B, 703 62 Örebro, Sweden</p>
+
+        </div>
+
+        <!-- COLUMN 3: INFORMATION -->
+        <div class="footer-col">
+
+            <h3>INFORMATION</h3>
+
+            <p><a href="terms.html">Terms & Conditions</a></p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <script src ="web2.js"></script>
+
+</body>
+</html>

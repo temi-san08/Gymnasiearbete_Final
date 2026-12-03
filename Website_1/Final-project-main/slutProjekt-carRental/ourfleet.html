@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Fleet</title>
+    <link rel="stylesheet" href="outfleet.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Antic+Didone&family=Italiana&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- LENIS SMOOTH SCROOL SCRIPT -->
+    <style>
+      html.lenis,
+      html.lenis body {
+        height: auto;
+      }
+      .lenis-smooth {
+        scroll-behavior: auto !important;
+      }
+      .lenis-smooth [data-lenis-prevent] {
+        scroll-overflow: contain;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVIGATION BAR  -->
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html"> <img src="logo-2.png" alt="VeloCar Logo" /></a>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="ourfleet.html">OUR FLEET</a>
+        <a href="#footer">CONTACTS</a>
+        <a href="more.html">TERMS & CONDITIONS</a>
+      </div>
+
+      <div class="nav-btn">
+        <a href="book.html">BOOK NOW </a>
+      </div>
+    </nav>
+
+    <!-- PAGE HEADING-->
+
+    <div class="heading">
+      <h1>LUXURY CAR COLLECTION</h1>
+    </div>
+
+    <!-- BRAND FILTER BUTTONS  -->
+
+    <div class="brand-filter-buttons">
+      <button onclick="filterCars('all')">All</button>
+      <button onclick="filterCars('aston-martin')">Aston Martin</button>
+      <button onclick="filterCars('bentley')">Bentley</button>
+      <button onclick="filterCars('ferrari')">Ferrari</button>
+      <button onclick="filterCars('lamborghini')">Lamborghini</button>
+      <button onclick="filterCars('rollsroyce')">Rolls Royce</button>
+      <button onclick="filterCars('chevrolet')">Chevrolet</button>
+      <button onclick="filterCars('mclaren')">McLaren</button>
+      <button onclick="filterCars('bmw')">BMW</button>
+      <button onclick="filterCars('porsche')">Porsche</button>
+      <button onclick="filterCars('tesla')">Tesla</button>
+      <button onclick="filterCars('mercedes')">Mercedes</button>
+      <button onclick="filterCars('cadillac')">Cadillac</button>
+    </div>
+
+    <!-- PRICE FILTER BUTTONS  -->
+
+    <div class="price-filter-buttons">
+      <button onclick="filterPrice(0,1000)">Under $1000</button>
+      <button onclick="filterPrice(1000,2000)">$1000 - $2000</button>
+      <button onclick="filterPrice(2000,3000)">$2000 - $3000</button>
+      <button onclick="filterPrice(3000,10000)">$3000+</button>
+      <button onclick="showAllCars()">All Prices</button>
+    </div>
+
+    <!-- FLEET CONTAINER -->
+
+    <div class="cars-container">
+      <div class="aston-martin" data-brand="aston-martin">
+        <div class="car-card">
+          <img
+            src="fleet-img/aston-martin-img/2019_Aston_Martin_DB11_Volante_Convertible_in_Magnetic_Silver,_front_right.jpg"
+            alt="Aston Martin DB11"
+          />
+          <span class="credit">Photo: Damian B Oh • CC BY-SA 4.0</span>
+          <h3>Aston Martin DB11</h3>
+          <div class="description-border">
+            <p>Color: Tungsten Silver</p>
+            <p>
+              A refined grand tourer blending elegant design with powerful
+              performance.
+            </p>
+            <p><strong>Top Speed:</strong> 200 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,200</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/aston-martin-img/Aston_Martin_DB11_Volante_AM5_Aston_Martin_Racing_Green_(3).jpg"
+            alt="Aston Martin DB11 Volante"
+          />
+          <span class="credit">Photo: Damian B Oh • CC BY-SA 4.0</span>
+          <h3>Aston Martin DB11 Volante</h3>
+          <div class="description-border">
+            <p>Color: British Racing Green</p>
+            <p>
+              An open-top luxury tourer offering smooth performance and timeless
+              style.
+            </p>
+            <p><strong>Top Speed:</strong> 192 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,300</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/aston-martin-img/Aston_Martin_DB11_Volante_AM5_Xenon_Grey_(7).jpg"
+            alt="Aston Martin Vantage"
+          />
+          <span class="credit">Photo: Mr. choppers • CC BY-SA 3.0</span>
+          <h3>Aston Martin Vantage</h3>
+          <div class="description-border">
+            <p>Color: Magnetic Silver</p>
+            <p>
+              A bold sports car engineered for precision handling and speed.
+            </p>
+            <p><strong>Top Speed:</strong> 195 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,100</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bentley" data-brand="bentley">
+        <div class="car-card">
+          <img
+            src="fleet-img/bentley-img/gold-bentayga-Apex-Bentley.jpeg"
+            alt="Bentley Bentayga"
+          />
+          <h3>Bentley Bentayga</h3>
+          <div class="description-border">
+            <p>Color: Burnt Orange Metallic</p>
+            <p>
+              A luxury SUV combining handcrafted interiors with powerful
+              performance.
+            </p>
+            <p><strong>Top Speed:</strong> 190 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $900</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/bentley-img/black-2017-bentley-continental-gtc-144800-603873127.webp"
+            alt="Bentley Continental GT Convertible"
+          />
+          <h3>Bentley Continental GT Convertible</h3>
+          <div class="description-border">
+            <p>Color: Onyx Black</p>
+            <p>
+              A sophisticated convertible delivering effortless power and
+              luxury.
+            </p>
+            <p><strong>Top Speed:</strong> 207 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,100</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ferrari" data-brand="ferrari">
+        <div class="car-card">
+          <img
+            src="fleet-img/ferrari-img/ferrari-1907573_1280.jpg"
+            alt="Ferrari LaFerrari"
+          />
+          <h3>Ferrari LaFerrari</h3>
+          <div class="description-border">
+            <p>Color: Giallo Modena</p>
+            <p>A rare hybrid hypercar representing peak Ferrari engineering.</p>
+            <p><strong>Top Speed:</strong> 217 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $6,000</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/ferrari-img/Red_2019_Ferrari_SF90_Stradale_(48264238897).jpg"
+            alt="Ferrari SF90 Stradale"
+          />
+          <h3>Ferrari SF90 Stradale</h3>
+          <div class="description-border">
+            <p>Color: Rosso Corsa</p>
+            <p>
+              A cutting-edge hybrid supercar delivering extreme speed and
+              innovation.
+            </p>
+            <p><strong>Top Speed:</strong> 211 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $4,500</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lamborghini" data-brand="lamborghini">
+        <div class="car-card">
+          <img
+            src="fleet-img/lambo-img/lambopexels-image-hunter-281453274-26954164 (1).jpg"
+            alt="Lamborghini Huracán"
+          />
+          <h3>Lamborghini Huracán</h3>
+          <div class="description-border">
+            <p>Color: Nero Noctis</p>
+            <p>A sharp and agile V10-powered supercar.</p>
+            <p><strong>Top Speed:</strong> 202 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $2,000</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/lambo-img/Lamborghini_Aventador_LP_700-4_Roadster_(50863005516).jpg"
+            alt="Lamborghini Aventador Roadster"
+          />
+          <span class="credit">Photo: Alexander Prevot • CC BY-SA 2.0</span>
+          <h3>Lamborghini Aventador Roadster</h3>
+          <div class="description-border">
+            <p>Color: Grigio Telesto</p>
+            <p>An iconic V12 roadster delivering extreme performance.</p>
+            <p><strong>Top Speed:</strong> 217 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $3,500</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/lambo-img/lamborghini-urus-lamborghini-wallpaper.jpg"
+            alt="Lamborghini Urus"
+          />
+          <h3>Lamborghini Urus</h3>
+          <div class="description-border">
+            <p>Color: Giallo Auge</p>
+            <p>A high-performance SUV combining speed and practicality.</p>
+            <p><strong>Top Speed:</strong> 190 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,200</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mclaren" data-brand="mclaren">
+        <div class="car-card">
+          <img
+            src="fleet-img/mclaren-img/2023_McLaren_Artura_2.jpg"
+            alt="McLaren Artura"
+          />
+          <span class="credit">Photo: Calreyn88 • CC BY-SA 4.0</span>
+          <h3>McLaren Artura</h3>
+          <div class="description-border">
+            <p>Color: Volcano Black</p>
+            <p>
+              A next-generation hybrid supercar with lightweight performance.
+            </p>
+            <p><strong>Top Speed:</strong> 205 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $2,200</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/mclaren-img/pexels-lazaro-rodriguez-jr-11199025-6656721.jpg"
+            alt="McLaren 765LT"
+          />
+          <h3>McLaren 765LT</h3>
+          <div class="description-border">
+            <p>Color: Volcano Red</p>
+            <p>A track-focused supercar built for extreme performance.</p>
+            <p><strong>Top Speed:</strong> 205 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $3,800</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/mclaren-img/pexels-mohit-hambiria-92377455-12484845.jpg"
+            alt="McLaren 720S Spider"
+          />
+          <h3>McLaren 720S Spider</h3>
+          <div class="description-border">
+            <p>Color: Burton Blue</p>
+            <p>An open-top supercar with breathtaking performance.</p>
+            <p><strong>Top Speed:</strong> 212 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $3,000</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rollroyce" data-brand="rollsroyce">
+        <div class="car-card">
+          <img
+            src="fleet-img/rolls-royce-img/black-Rolls-Royce_Cullinan.jpg"
+            alt="Rolls-Royce Cullinan"
+          />
+          <h3>Rolls-Royce Cullinan</h3>
+          <div class="description-border">
+            <p>Color: Diamond Black</p>
+            <p>The pinnacle of luxury SUVs with unmatched comfort.</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,500</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/rolls-royce-img/grey-rollsroyceghose.jpg"
+            alt="Rolls-Royce Ghost"
+          />
+          <h3>Rolls-Royce Ghost</h3>
+          <div class="description-border">
+            <p>Color: Arctic Grey</p>
+            <p>A modern luxury sedan with effortless performance.</p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,400</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/rolls-royce-img/red-rollsroycecullian.jpg"
+            alt="Rolls-Royce Cullinan Red"
+          />
+          <h3>Rolls-Royce Cullinan</h3>
+          <div class="description-border">
+            <p>Color: Salamanca Red</p>
+            <p>A bold expression of luxury and presence.</p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $2,000</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/rolls-royce-img/white-rollsroyce-ghost.jpg"
+            alt="Rolls-Royce Phantom"
+          />
+          <h3>Rolls-Royce Phantom</h3>
+          <div class="description-border">
+            <p>Color: English White</p>
+            <p>The ultimate statement of luxury and refinement.</p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $2,000</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chevrolet" data-brand="chevrolet">
+        <div class="car-card">
+          <img
+            src="fleet-img/chevrolet-img/Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg"
+            alt="Chevrolet Corvette C8"
+          />
+          <span class="credit">Photo: Alexander Migl • CC BY-SA 4.0</span>
+          <h3>Chevrolet Corvette C8</h3>
+          <div class="description-border">
+            <p>Color: Torch Red</p>
+            <p>A mid-engine American icon with supercar performance.</p>
+            <p><strong>Top Speed:</strong> 194 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $800</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bmw" data-brand="bmw">
+        <div class="car-card">
+          <img src="fleet-img/bmw-img/2024_BMW_X7_M60.jpg" alt="BMW X7" />
+          <span class="credit">Photo: Calreyn88 • CC BY-SA 4.0</span>
+          <h3>BMW X7</h3>
+          <div class="description-border">
+            <p>Color: Mineral White</p>
+            <p>A full-size luxury SUV with strong presence and comfort.</p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $600</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/bmw-img/BMW_G70_740i_sDrive_M_Sport_Black_Sapphire_Metallic_(57).jpg"
+            alt="BMW 7 Series"
+          />
+          <span class="credit">Photo: Damian B Oh • CC BY-SA 4.0</span>
+          <h3>BMW 7 Series</h3>
+          <div class="description-border">
+            <p>Color: Black Sapphire</p>
+            <p>A flagship sedan with advanced technology and comfort.</p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $700</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/bmw-img/BMW_G70E_i7_xDrive60_Design_Pure_Excellence_BMW_Individual_Oxide_Grey_(6).jpg"
+            alt="BMW i7"
+          />
+          <span class="credit">Photo: Damian B Oh • CC BY-SA 4.0</span>
+          <h3>BMW i7</h3>
+          <div class="description-border">
+            <p>Color: Oxide Grey</p>
+            <p>An all-electric luxury sedan with silent performance.</p>
+            <p><strong>Top Speed:</strong> 149 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $750</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img src="fleet-img/bmw-img/BMW_XM_(G09)_IMG_7778.jpg" alt="BMW XM" />
+          <span class="credit">Photo: Alexander-93 • CC BY-SA 4.0</span>
+          <h3>BMW XM</h3>
+          <div class="description-border">
+            <p>Color: Brooklyn Blue</p>
+            <p>A bold high-performance SUV with electrified power.</p>
+            <p><strong>Top Speed:</strong> 168 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,000</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tesla" data-brand="tesla">
+        <div class="car-card">
+          <img
+            src="fleet-img/tesla-img/Tesla_Model_S_2024_Blue.jpg"
+            alt="Tesla Model S"
+          />
+          <span class="credit">Photo: Correlated alembic • CC BY-SA 4.0</span>
+          <h3>Tesla Model S</h3>
+          <div class="description-border">
+            <p>Color: Deep Blue</p>
+            <p>
+              A premium electric sedan with long range and rapid acceleration.
+            </p>
+            <p><strong>Top Speed:</strong> 200 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $900</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img src="fleet-img/tesla-img/tesla.webp" alt="Tesla Model X" />
+          <h3>Tesla Model X</h3>
+          <div class="description-border">
+            <p>Color: Pearl White</p>
+            <p>A futuristic SUV with falcon-wing doors and advanced tech.</p>
+            <p><strong>Top Speed:</strong> 163 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $850</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="porsche" data-brand="porsche">
+        <div class="car-card">
+          <img
+            src="fleet-img/porsche-img/Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg"
+            alt="Porsche Panamera"
+          />
+          <span class="credit">Photo: Alexander-93 • CC BY-SA 4.0</span>
+          <h3>Porsche Panamera</h3>
+          <div class="description-border">
+            <p>Color: Palladium Metallic (Gold/Bronze tone)</p>
+            <p>
+              A sporty luxury sedan blending performance with everyday
+              usability.
+            </p>
+            <p><strong>Top Speed:</strong> 190 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $900</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/porsche-img/Porsche_Taycan_Turbo_S_White_(1).jpg"
+            alt="Porsche Taycan"
+          />
+          <span class="credit">Photo: Damian B Oh • CC BY-SA 4.0</span>
+          <h3>Porsche Taycan</h3>
+          <div class="description-border">
+            <p>Color: Carrara White Metallic</p>
+            <p>
+              All-electric Porsche with sleek design and instant acceleration.
+            </p>
+            <p><strong>Top Speed:</strong> 162 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $950</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/porsche-img/porsche-911-gt3-2865400_1280.jpg"
+            alt="Porsche 911 GT3"
+          />
+          <h3>Porsche 911 GT3</h3>
+          <div class="description-border">
+            <p>Color: Guards Red</p>
+            <p>
+              Track-focused 911 with aggressive aerodynamics and high-revving
+              engine.
+            </p>
+            <p><strong>Top Speed:</strong> 198 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $2,000</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mercedes" data-brand="mercedes">
+        <div class="car-card">
+          <img
+            src="fleet-img/mercedes-img/MERCEDES_MAYBACH_S-CLASS_(W223)_China_(6).jpg"
+            alt="Mercedes-Maybach S-Class"
+          />
+          <span class="credit">Photo: Dinkun Chen • CC BY-SA 4.0</span>
+          <h3>Mercedes-Maybach S-Class</h3>
+          <div class="description-border">
+            <p>Color: Obsidian Black Metallic</p>
+            <p>
+              Ultra-luxury flagship sedan with extended wheelbase and
+              chrome-heavy styling.
+            </p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,200</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/mercedes-img/Mercedes-Benz_G_300_CDI_Professional_(W_461)_–_Frontansicht,_7._August_2012,_Stuttgart.jpg"
+            alt="Mercedes-Benz G-Class"
+          />
+          <span class="credit">Photo: M 93 • CC BY-SA 3.0</span>
+          <h3>Mercedes-Benz G-Class</h3>
+          <div class="description-border">
+            <p>Color: Designo Night Black Magno (Matte Black)</p>
+            <p>
+              Iconic boxy SUV with off-road capability and premium upgrades.
+            </p>
+            <p><strong>Top Speed:</strong> 137 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $900</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/mercedes-img/Mercedes-Maybach_EQS_SUV_001.jpg"
+            alt="Mercedes-Maybach EQS SUV"
+          />
+          <span class="credit"
+            >Photo: JustAnotherCarDesigner • CC BY-SA 4.0</span
+          >
+          <h3>Mercedes-Maybach EQS SUV</h3>
+          <div class="description-border">
+            <p>Color: High-Tech Silver / Two-tone Black</p>
+            <p>
+              Fully electric Maybach SUV with futuristic design and luxury
+              interior.
+            </p>
+            <p><strong>Top Speed:</strong> 130 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $1,100</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/mercedes-img/pexels-mikebirdy-17418689.jpg"
+            alt="Mercedes-Benz G-Class"
+          />
+          <span class="credit">Photo: Alexander Migl • CC BY-SA 4.0</span>
+          <h3>Mercedes-Benz G-Class</h3>
+          <div class="description-border">
+            <p>Color: G Manufaktur Hyacinth Red Metallic</p>
+            <p>
+              High-performance version of the G-Wagon with aggressive styling.
+            </p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $500</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cadillac" data-brand="cadillac">
+        <div class="car-card">
+          <img
+            src="fleet-img/cadillac-img/2020_Cadillac_CT6_Luxury_(3.6_AWD)_in_Red_Horizon_Tintcoat,_front_left.jpg"
+            alt="Cadillac CT6"
+          />
+          <span class="credit">Photo: Mr.choppers • CC BY-SA 3.0</span>
+          <h3>Cadillac CT6</h3>
+          <div class="description-border">
+            <p>Color: Red Horizon Tintcoat</p>
+            <p>Full-size luxury sedan with sharp Cadillac design language.</p>
+            <p><strong>Top Speed:</strong> 155 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $500</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card">
+          <img
+            src="fleet-img/cadillac-img/Cadillac_Escalade_ESV_Platinum_GMTK2XX_Black_Raven_(1).jpg"
+            alt="Cadillac Escalade"
+          />
+          <span class="credit">Photo: Damian B Oh • CC BY-SA 4.0</span>
+          <h3>Cadillac Escalade</h3>
+          <div class="description-border">
+            <p>Color: Black Raven</p>
+            <p>Large luxury SUV known for its presence, size, and comfort.</p>
+            <p><strong>Top Speed:</strong> 130 mph</p>
+            <div class="price-row">
+              <p><strong>Price per day:</strong> $750</p>
+              <a href="book.html" class="rent-btn">Rent Car</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+ <!-- FOOTER SECTION -->
+ <footer class="footer" id="footer">
+  <div class="footer-container">
+    <!-- Column 1: Logo & Motto -->
+    <div class="footer-col">
+      <img src="logo-2.png" alt="VeloCar Logo" class="footer-logo" />
+      <p class="footer-description">
+        Experience performance, elegance, and comfort like never before.
+        Drive the car you’ve always imagined.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#">
+          <img src="icons-img/icons8-facebook-48.png" alt="Facebook" />
+        </a>
+
+        <a href="#">
+          <img src="icons-img/icons8-instagram-50.png" alt="Instagram" />
+        </a>
+
+        <a href="#">
+          <img src="icons-img/icons8-x-50.png" alt="X" />
+        </a>
+      </div>
+    </div>
+
+    <!-- Column 2: Contact Info -->
+    <div class="footer-col">
+      <h3>CONTACTS</h3>
+      <p><strong>076 798 ****</strong></p>
+      <p>velocars@gmail.com</p>
+      <p>Björkgatan 14B, 703 62 Örebro, Sweden</p>
+    </div>
+
+    <!-- Column 3: Brands -->
+    <div class="footer-col">
+      <h3>BRANDS</h3>
+      <ul>
+        <li><a href="#">Aston Martin</a></li>
+        <li><a href="#">Bentley</a></li>
+        <li><a href="#">Ferrari</a></li>
+        <li><a href="#">Lamborghini</a></li>
+        <li><a href="#">Rolls Royce</a></li>
+        <li><a href="#">Chevrolet</a></li>
+        <li><a href="#">McLaren</a></li>
+        <li><a href="#">BMW</a></li>
+        <li><a href="#">Porsche</a></li>
+        <li><a href="#">Tesla</a></li>
+        <li><a href="#">Mercedes</a></li>
+        <li><a href="#">Cadillac</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Useful Links -->
+    <div class="footer-col">
+      <h3>USEFUL LINKS</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="ourfleet.html">Our Fleet</a></li>
+        <li><a href="more.html">Terms & Conditions</a></li>
+        <li><a href="#footer">CONTACTS</a></li>
+        <li><a href="book.html">Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</fo-oter>
+
+
+
+    <!-- LENIS SMOOTH SCROLL SETUP  -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.36/dist/lenis.min.js"></script>
+    <script>
+      // Initialize Lenis Smooth Scroll
+      const lenis = new Lenis({
+        duration: 1.2, // Scroll animation speed in seconds
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // Cinematic fluid curve
+        orientation: "vertical",
+        gestureOrientation: "vertical",
+        smoothWheel: true,
+        wheelMultiplier: 1,
+        infinite: false,
+      });
+
+      //ANIMATION LOOOP
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+    </script>
+
+    <!-- CAR FILTER OPTIONS  -->
+    <script>
+      //CAR BRAND FILTER
+      function filterCars(brand) {
+        const sections = document.querySelectorAll(".cars-container > div");
+
+        sections.forEach((section) => {
+          const match = section.getAttribute("data-brand");
+
+          if (brand === "all" || match === brand) {
+            section.style.display = "contents";
+          } else {
+            section.style.display = "none";
+          }
+        });
+
+        if (typeof lenis !== "undefined") {
+          lenis.resize();
+        }
+      }
+
+      //CAR PRICE FILTER
+
+      function filterPrice(min, max) {
+        const cards = document.querySelectorAll(".car-card");
+
+        cards.forEach((card) => {
+          const priceText = card.innerText.match(/\$([\d,]+)/);
+          if (!priceText) return;
+
+          const price = parseInt(priceText[1].replace(/,/g, ""));
+
+          if (price >= min && price <= max) {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        });
+
+        if (typeof lenis !== "undefined") {
+          lenis.notify();
+        }
+      }
+
+      //SHOW ALL CARS FILTER
+
+      function showAllCars() {
+        const cards = document.querySelectorAll(".car-card");
+
+        cards.forEach((card) => {
+          card.style.display = "block";
+        });
+
+        if (typeof lenis !== "undefined") {
+          lenis.resize();
+        }
+      }
+    </script>
+  </body>
+</html>
