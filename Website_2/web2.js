@@ -13,7 +13,7 @@ const resetButton = document.getElementById("reset-filters");
 let allCars = [];
 
 // Get car information from cars.json
-fetch("cars.json")
+fetch("cars.JSON")
     .then(response => response.json())
     .then(cars => {
         allCars = cars;
